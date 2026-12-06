@@ -8,8 +8,8 @@ I hold a Master of Science in Data Science from NYU and am interested in connect
 <h3 align="left">Contact:</h3>
 
 - Email: jinchoi595@gmail.com
-- LinkedIn: [linkedin.com/in/jinchoi300](https://www.linkedin.com/in/jinchoi595/)
-- Portfolio: [https://choijin.github.io/portfolio/](https://choijin.github.io/portfolio/)
+- LinkedIn: [linkedin.com/in/jinchoi595](https://www.linkedin.com/in/jinchoi595/)
+- Portfolio: [https://www.jinchoi.dev/projects](https://www.jinchoi.dev/projects)
 
 <h3 align="left">Languages and Tools:</h3>
 
