@@ -9,7 +9,7 @@ I hold a Master of Science in Data Science from NYU and am interested in connect
 
 - Email: jinchoi595@gmail.com
 - LinkedIn: [linkedin.com/in/jinchoi300](https://www.linkedin.com/in/jinchoi595/)
-- Portfolio: [https://choijin.github.io/Portfolio/](https://choijin.github.io/Portfolio/)
+- Portfolio: [https://choijin.github.io/portfolio/](https://choijin.github.io/portfolio/)
 
 <h3 align="left">Languages and Tools:</h3>
 
